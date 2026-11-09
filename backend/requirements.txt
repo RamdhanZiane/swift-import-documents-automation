@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pypdf
+pdfplumber
+pytesseract
+Pillow
+pdf2image
+paddlepaddle
+paddleocr
+numpy
+langgraph
+langchain-google-genai
+langchain-core
+python-dotenv
